@@ -18,6 +18,7 @@
 | [0326-power-of-three](https://github.com/saipavan954/leetcode-solutions/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/saipavan954/leetcode-solutions/tree/master/0342-power-of-four) |
 | [0367-valid-perfect-square](https://github.com/saipavan954/leetcode-solutions/tree/master/0367-valid-perfect-square) |
+| [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/saipavan954/leetcode-solutions/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1486-xor-operation-in-an-array](https://github.com/saipavan954/leetcode-solutions/tree/master/1486-xor-operation-in-an-array) |
 | [1512-number-of-good-pairs](https://github.com/saipavan954/leetcode-solutions/tree/master/1512-number-of-good-pairs) |
 | [1688-count-of-matches-in-tournament](https://github.com/saipavan954/leetcode-solutions/tree/master/1688-count-of-matches-in-tournament) |
