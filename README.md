@@ -60,6 +60,7 @@
 | [3894-traffic-signal-color](https://github.com/saipavan954/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 | [3895-count-digit-appearances](https://github.com/saipavan954/leetcode-solutions/tree/master/3895-count-digit-appearances) |
 | [3945-digit-frequency-score](https://github.com/saipavan954/leetcode-solutions/tree/master/3945-digit-frequency-score) |
+| [3959-check-good-integer](https://github.com/saipavan954/leetcode-solutions/tree/master/3959-check-good-integer) |
 ## Array
 |  |
 | ------- |
@@ -139,6 +140,7 @@
 | [3838-weighted-word-mapping](https://github.com/saipavan954/leetcode-solutions/tree/master/3838-weighted-word-mapping) |
 | [3894-traffic-signal-color](https://github.com/saipavan954/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 | [3925-concatenate-array-with-reverse](https://github.com/saipavan954/leetcode-solutions/tree/master/3925-concatenate-array-with-reverse) |
+| [3959-check-good-integer](https://github.com/saipavan954/leetcode-solutions/tree/master/3959-check-good-integer) |
 ## Hash Table
 |  |
 | ------- |
