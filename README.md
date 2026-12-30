@@ -42,6 +42,7 @@
 | [2443-sum-of-number-and-its-reverse](https://github.com/saipavan954/leetcode-solutions/tree/master/2443-sum-of-number-and-its-reverse) |
 | [2447-number-of-subarrays-with-gcd-equal-to-k](https://github.com/saipavan954/leetcode-solutions/tree/master/2447-number-of-subarrays-with-gcd-equal-to-k) |
 | [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/saipavan954/leetcode-solutions/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
+| [2457-minimum-addition-to-make-integer-beautiful](https://github.com/saipavan954/leetcode-solutions/tree/master/2457-minimum-addition-to-make-integer-beautiful) |
 | [2469-convert-the-temperature](https://github.com/saipavan954/leetcode-solutions/tree/master/2469-convert-the-temperature) |
 | [2485-find-the-pivot-integer](https://github.com/saipavan954/leetcode-solutions/tree/master/2485-find-the-pivot-integer) |
 | [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/saipavan954/leetcode-solutions/tree/master/2507-smallest-value-after-replacing-with-sum-of-prime-factors) |
@@ -490,6 +491,7 @@
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/saipavan954/leetcode-solutions/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/saipavan954/leetcode-solutions/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/saipavan954/leetcode-solutions/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
+| [2457-minimum-addition-to-make-integer-beautiful](https://github.com/saipavan954/leetcode-solutions/tree/master/2457-minimum-addition-to-make-integer-beautiful) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
