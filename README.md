@@ -121,6 +121,7 @@
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/saipavan954/leetcode-solutions/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/saipavan954/leetcode-solutions/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2367-number-of-arithmetic-triplets](https://github.com/saipavan954/leetcode-solutions/tree/master/2367-number-of-arithmetic-triplets) |
+| [2432-the-employee-that-worked-on-the-longest-task](https://github.com/saipavan954/leetcode-solutions/tree/master/2432-the-employee-that-worked-on-the-longest-task) |
 | [2447-number-of-subarrays-with-gcd-equal-to-k](https://github.com/saipavan954/leetcode-solutions/tree/master/2447-number-of-subarrays-with-gcd-equal-to-k) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/saipavan954/leetcode-solutions/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/saipavan954/leetcode-solutions/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
